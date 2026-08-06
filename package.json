@@ -1,0 +1,39 @@
+{
+	"name": "com.maxim-pylev.daw2unity",
+	"displayName":"DAW2UNITY",
+	"version": "0.1.0",
+	"unity": "6000.3",
+	"unityRelease": "7f1",
+	"description": "Little personal package for:\n- Receiving MIDI messages with additional data as OSC messages (using extOSC) from Ableton Live and converting them into game events with the appropriate payload;\n- Syncing Ableton Live and Unity using two-way Playback commands.",
+	"dependencies": {
+		"com.iam1337.extosc": "1.19.7"
+	},
+	"author": {
+		"name": "Maxim Pylev",
+		"url": "https://github.com/MaximPylev",
+		"email": "maxpylevcontact@gmail.com"
+	},
+	"samples": [
+    {
+      "displayName": "CC",
+      "path": "Samples/MIDI/CC"
+    },
+    {
+      "displayName": "Note",
+      "path": "Samples/MIDI/Note"
+    },
+    {
+      "displayName": "PitchBend",
+      "path": "Samples/MIDI/PitchBend"
+    },
+    {
+      "displayName": "PolyphonicAftertouch",
+      "path": "Samples/MIDI/PolyphonicAftertouch"
+    },
+    {
+      "displayName": "Play & Stop",
+      "path": "Samples/Playback/Play&Stop"
+    }
+	],
+	"license": "MIT"
+}
