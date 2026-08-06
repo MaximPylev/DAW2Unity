@@ -16,23 +16,23 @@
 	"samples": [
     {
       "displayName": "CC",
-      "path": "Samples~/MIDI/CC"
+      "path": "Samples/MIDI/CC"
     },
     {
       "displayName": "Note",
-      "path": "Samples~/MIDI/Note"
+      "path": "Samples/MIDI/Note"
     },
     {
       "displayName": "PitchBend",
-      "path": "Samples~/MIDI/PitchBend"
+      "path": "Samples/MIDI/PitchBend"
     },
     {
       "displayName": "PolyphonicAftertouch",
-      "path": "Samples~/MIDI/PolyphonicAftertouch"
+      "path": "Samples/MIDI/PolyphonicAftertouch"
     },
     {
       "displayName": "Play & Stop",
-      "path": "Samples~/Playback/Play&Stop"
+      "path": "Samples/Playback/Play&Stop"
     }
 	],
 	"license": "MIT"
