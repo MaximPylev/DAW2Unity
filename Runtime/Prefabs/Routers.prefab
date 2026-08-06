@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 2437737136435387802}
   - component: {fileID: 8762108269211929671}
   - component: {fileID: 1196329659083478648}
-  - component: {fileID: 4061654410526689170}
-  - component: {fileID: 8230160383711290347}
+  - component: {fileID: 7878537011066040628}
+  - component: {fileID: 5572109550648871191}
   m_Layer: 0
   m_Name: Routers
   m_TagString: Untagged
@@ -78,7 +78,7 @@ MonoBehaviour:
   _remoteHost: 127.0.0.1
   _remotePort: 7000
   _useBundle: 0
---- !u!114 &4061654410526689170
+--- !u!114 &7878537011066040628
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -87,13 +87,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 4272073620347811454}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5a021123fd42a8a4aaf5d36f2a4f8415, type: 3}
+  m_Script: {fileID: 11500000, guid: 9cd28333802f5904295d368192a9e2d5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DAW2UNITY.MIDIMessagesRouter
+  m_EditorClassIdentifier: DAW2UNITY::DAW2UNITY.MIDIMessagesRouter
   _receiverAddress: /unity/midi/
-  _MIDIRoutingTable: {fileID: 11400000, guid: a2b38ed155dabb64e8aa80b7bbae4b66, type: 2}
+  _MIDIRoutingTable: {fileID: 0}
   OSCMessagesSignature: d2u
---- !u!114 &8230160383711290347
+--- !u!114 &5572109550648871191
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -102,10 +102,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 4272073620347811454}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a9a257cf57202447a2f209eb8b130f3, type: 3}
+  m_Script: {fileID: 11500000, guid: f13f15a6d21b76044ae58adbb594dfe7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DAW2UNITY.PlaybackMessagesRouter
+  m_EditorClassIdentifier: DAW2UNITY::DAW2UNITY.PlaybackMessagesRouter
   _receiverAddress: /unity/playback/
   _transmitterAddress: /daw/playback/
-  DAWPlaybackEventsTable: {fileID: 11400000, guid: a7fd232fbb6fe854f92d397391a37e37, type: 2}
-  UnityPlaybackEventsTable: {fileID: 11400000, guid: 2f63befa9b3a1b54e8f071e0634ee9d4, type: 2}
+  DAWPlaybackEventsTable: {fileID: 0}
+  UnityPlaybackEventsTable: {fileID: 0}

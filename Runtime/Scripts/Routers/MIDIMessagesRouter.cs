@@ -40,6 +40,12 @@ namespace DAW2UNITY
 
         private void OSCReceiverCallback(OSCMessage message)
         {
+            if (_MIDIRoutingTable == null)
+            {
+                Debug.LogWarning("MIDI Routing Table is not set");
+                return;
+            }
+
             List<OSCValue> values = message.Values;
 
              if (values.Count != 5)
